@@ -1,4 +1,5 @@
 **Q.** I got an error like this:
+
 ![](https://i.imgur.com/GWopKYN.png)
 
 **A.** The bot cant find the file. Ensure all images for Pokemon are in the /img/ folder.
