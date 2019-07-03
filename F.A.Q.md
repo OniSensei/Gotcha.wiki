@@ -1,5 +1,6 @@
 **Q.** I got an error like this:
 ![](https://i.imgur.com/GWopKYN.png)
+
 **A.** The bot cant find the file. Ensure all images for Pokemon are in the /img/ folder.
 
 **Q.** The spammer works but its not catching Pokemon!?
