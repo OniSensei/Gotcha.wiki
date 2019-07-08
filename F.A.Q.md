@@ -4,4 +4,4 @@
   * Make sure your primary monitor is not scaled up. Some larger monitors will up the scaling to make the text easier to see. Right click your desktop and click 'Display Settings' then in under 'Scale and Layout' make sure it's at 100%
 
 * The bot thinks a pokemon spawned even after I already caught it
-  * You should change the size of your discord window. If the window is to tall then the pokemon spawn will be visible after you catch it. Consider making the windows smaller so after the catch notification the spawn is bumped off the window.
+  * You should change the size of your discord window. If the window is to tall then the pokemon spawn will be visible after you catch it. Consider making the window smaller so after the catch notification the spawn is bumped off the window.
