@@ -5,3 +5,4 @@
 
 * The bot thinks a pokemon spawned even after I already caught it
   * You should change the size of your discord window. If the window is to tall then the pokemon spawn will be visible after you catch it. Consider making the window smaller so after the catch notification the spawn is bumped off the window.
+  ![https://i.imgur.com/yPVeP01.png](https://i.imgur.com/yPVeP01.png)
